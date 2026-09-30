@@ -38,6 +38,7 @@ Here are some ideas to get you started:
   <a href="https://www.atlassian.com/software/jira">
     <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=Jira&logoColor=white"/></a>
 
+* [autoware](https://github.com/autowarefoundation/autoware)
 * [OpenPCDet](https://github.com/open-mmlab/openPCDet)
 * [CenterPoint](https://github.com/tianweiy/CenterPoint)
 * [MMDetection3D](https://github.com/open-mmlab/mmdetection3d)
