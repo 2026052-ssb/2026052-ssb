@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 45 440 232" width="880" height="464" role="img" aria-labelledby="crane-title">
+<title id="crane-title">2도크 GC-04 골리앗 크레인 개념도</title>
+<style>
+.steel { fill: #e5ebf1; stroke: #344252; stroke-linejoin: round; }
+.wire { fill: none; stroke: #344252; stroke-linejoin: round; }
+</style>
+<rect x="0" y="45" width="440" height="232" fill="#fff"/>
+<path class="wire" d="M16 256L117 185M312 256L413 185M23 261L124 190M319 261L420 190"/>
+<path class="steel" d="M72 85L99 68H365L338 85ZM338 85L365 68V95L338 111ZM72 85H338V111H72Z"/>
+<path class="wire" d="M80 106l24-16 24 16 24-16 24 16 24-16 24 16 24-16 24 16 24-16 24 16"/>
+<path class="steel" d="M90 111H114L89 222H62ZM300 111H324L358 222H331ZM56 222H94V233H56ZM324 222H363V233H324Z"/>
+<g fill="#344252"><circle cx="64" cy="236" r="4"/><circle cx="85" cy="236" r="4"/><circle cx="333" cy="236" r="4"/><circle cx="353" cy="236" r="4"/></g>
+<path class="steel" d="M143 73v-12h48v12ZM232 111v15h48v-15Z"/>
+<path class="wire" d="M155 111v76q0 13 10 9l3-5M184 111v68q0 13 10 9l3-5M256 126v72q0 13 10 9l3-5"/>
+</svg>
