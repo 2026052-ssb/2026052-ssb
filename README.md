@@ -17,6 +17,7 @@ Here are some ideas to get you started:
   <source media="(prefers-color-scheme: dark)" srcset="./gc04-crane-dark.svg">
   <img src="./gc04-crane.svg" alt="GC-04 골리앗 크레인 개념도">
 </picture>
+
 ---
 
   <a href="https://docs.ros.org/">
