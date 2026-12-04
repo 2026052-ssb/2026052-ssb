@@ -12,6 +12,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./gc04-crane-dark.svg">
+  <img src="./gc04-crane.svg" alt="GC-04 골리앗 크레인 개념도">
+</picture>
+---
+
   <a href="https://docs.ros.org/">
     <img src="https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ROS&logoColor=white"/></a>
     
